@@ -1,4 +1,4 @@
-# vodka-rdna
+# better-vodka-rdna
 
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/UbvZsSkxz)
 [![QQ group](https://img.shields.io/badge/QQ%20group-1137057759-12B7F5?logo=tencentqq&logoColor=white)](#community)
