@@ -11,16 +11,16 @@
 
 ## Status
 
-**Early, and tested on one card.** On an RX 7900 XTX (RDNA 3) the game starts, compiles all of its shaders, loads into the world and renders correctly, and ran for seven minutes without a fault.
+**Early, and tested on one card.** On an RX 9070 XT (RDNA 4) the game starts, compiles all of its shaders, loads into the world and renders correctly, and ran for seven minutes without a fault.
 
-- Not tested on any other card. RX 6000 and RX 9000 cards may need more work.
+- Not tested on any other card. RX 6000 and RX 7000 cards may need more work.
 - The very first start, while pipelines were still being made as the world appeared, once ended with the driver resetting the card (`0x887A0006`). Starts after that ran clean. If it happens to you, start it again.
 - The release has VODKA's launcher (`vodka-launcher.exe`), set to update only from this fork's releases, and `play.ps1` for starting from the command line: see [Quick start](#quick-start).
 - Based on VODKA v0.6.1.
 
 ## Quick start
 
-1. **Download** `vodka-rdna-win64.zip` from the [newest release](https://github.com/VGLALALA/vodka-rdna/releases) and extract it to a folder of its own, outside your game folder. To check the download, compare `Get-FileHash -Algorithm SHA256 .\vodka-rdna-win64.zip` with `SHA256SUMS.txt` from the same release.
+1. **Download** `better-vodka-rdna-main.zip` from the [newest release, under work!](https://github.com/ReworkLarp/better-vodka-rdna/releases) and extract it to a folder of its own, outside your game folder. To check the download, compare `Get-FileHash -Algorithm SHA256 .\vodka-rdna-win64.zip` with `SHA256SUMS.txt` from the same release.
 2. **Update your AMD driver** (Adrenalin) if it is old.
 3. **Start `vodka-launcher.exe`**, point it to your game folder, let it fetch the runtimes, and press **Play**. Use FSR, not the DLSS options. Or, from the command line instead: **open PowerShell in the extracted folder** (Shift + right-click the folder, "Open PowerShell window here") and run, with your own game folder:
 
